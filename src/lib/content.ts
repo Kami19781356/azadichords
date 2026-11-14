@@ -55,8 +55,8 @@ export const content: Record<Locale, Content> = {
       },
       "scrollHint": "(Scroll for more)",
       "promoBar": {
-        "label": "New: the official music video for «Golouleh»",
-        "href": "/music/golouleh"
+        "label": "New single «If I Die» — out now",
+        "href": "/music/age-mordam"
       }
     },
     "manifesto": {
@@ -189,6 +189,43 @@ export const content: Record<Locale, Content> = {
     ],
     "releases": [
       {
+        "slug": "age-mordam",
+        "title": "If I Die (Age Mordam)",
+        "catalogNumber": "",
+        "type": "single",
+        "artist": "kamran-rasoolzadeh",
+        "status": "out_now",
+        "releaseDate": "2026-11-14",
+        "coverImageCaption": "«اگه مُردم» / If I Die — Kamran Rasoolzadeh",
+        "tagline": "The new single by Kamran Rasoolzadeh — studio version",
+        "description": "«Age Mordam» (If I Die) — the newest song by Kamran Rasoolzadeh, released on Azadichords. Studio version.",
+        "demoAudioUrl": "/downloads/kamran-rasoolzadeh-if-i-die.mp3",
+        "downloadUrl": "/downloads/kamran-rasoolzadeh-if-i-die.mp3",
+        "downloadFilename": "Kamran Rasoolzadeh - If I Die (Age Mordam).mp3",
+        "pageTitle": "«اگه مُردم / If I Die» — Kamran Rasoolzadeh",
+        "coverImage": "/images/releases/age-mordam.jpg",
+        "credits": [
+          {
+            "role": "Words & Music",
+            "name": "Kamran Rasoolzadeh"
+          },
+          {
+            "role": "Music Producer",
+            "name": "Kamran Rasoolzadeh"
+          },
+          {
+            "role": "Label",
+            "name": "Azadichords"
+          }
+        ],
+        "videoUrl": "",
+        "videoCaption": "If I Die (Age Mordam) — official music video",
+        "tracks": [],
+        "streamingLinks": [],
+        "supportTierLink": true,
+        "purchaseNote": "Stream it everywhere — and stand behind the work."
+      },
+      {
         "slug": "golouleh",
         "title": "Golouleh (Bullet)",
         "catalogNumber": "",
@@ -201,6 +238,8 @@ export const content: Record<Locale, Content> = {
         "description": "Golouleh — a song that has just come into bloom, a “gol” (flower) in the heart of the bullet... The newest song by Kamran Rasoolzadeh.",
         "demoAudioUrl": "/downloads/golouleh-kamran-rasoolzadeh.mp3",
         "downloadUrl": "/downloads/golouleh-kamran-rasoolzadeh.mp3",
+        "downloadFilename": "",
+        "pageTitle": "",
         "coverImage": "/images/releases/golouleh.jpg",
         "credits": [
           {
@@ -587,8 +626,8 @@ export const content: Record<Locale, Content> = {
       },
       "scrollHint": "(برای ادامه اسکرول کنید)",
       "promoBar": {
-        "label": "جدید: موزیک‌ویدیوی رسمی «گلوله»",
-        "href": "/music/golouleh"
+        "label": "«اگه مُردم» منتشر شد · دانلودِ رایگان",
+        "href": "/music/age-mordam"
       }
     },
     "manifesto": {
@@ -721,6 +760,43 @@ export const content: Record<Locale, Content> = {
     ],
     "releases": [
       {
+        "slug": "age-mordam",
+        "title": "اگه مُردم",
+        "catalogNumber": "",
+        "type": "single",
+        "artist": "kamran-rasoolzadeh",
+        "status": "out_now",
+        "releaseDate": "2026-11-14",
+        "coverImageCaption": "«اگه مُردم» / If I Die — Kamran Rasoolzadeh",
+        "tagline": "تک‌آهنگِ تازه‌ی کامران رسول‌زاده — نسخه‌ی استودیویی",
+        "description": "«اگه مُردم»، تازه‌ترین ترانه‌ی کامران رسول‌زاده، با آکوردهای آزادی. نسخه‌ی استودیویی. دانلودش برای مخاطبانِ داخلِ ایران از همین صفحه رایگان است.",
+        "demoAudioUrl": "/downloads/kamran-rasoolzadeh-if-i-die.mp3",
+        "downloadUrl": "/downloads/kamran-rasoolzadeh-if-i-die.mp3",
+        "downloadFilename": "Kamran Rasoolzadeh - If I Die (Age Mordam).mp3",
+        "pageTitle": "«اگه مُردم / If I Die» — Kamran Rasoolzadeh",
+        "coverImage": "/images/releases/age-mordam.jpg",
+        "credits": [
+          {
+            "role": "ترانه و آهنگ",
+            "name": "کامران رسول‌زاده"
+          },
+          {
+            "role": "تهیه‌کننده‌ی موسیقی",
+            "name": "کامران رسول‌زاده"
+          },
+          {
+            "role": "لیبل",
+            "name": "آکوردهای آزادی"
+          }
+        ],
+        "videoUrl": "",
+        "videoCaption": "اگه مُردم — موزیک‌ویدیوی رسمی",
+        "tracks": [],
+        "streamingLinks": [],
+        "supportTierLink": true,
+        "purchaseNote": "اگر بیرونِ ایران هستی، با شنیدن در پلتفرم‌ها و حمایت از هنرمند کنارِ این کار باش."
+      },
+      {
         "slug": "golouleh",
         "title": "گلوله",
         "catalogNumber": "",
@@ -733,6 +809,8 @@ export const content: Record<Locale, Content> = {
         "description": "گلوله، ترانه‌ای که از دلِ زخم‌های تازه، «گل» کرده... تازه‌ترین ترانه‌ی کامران رسول‌زاده. دانلودش برای مخاطبانِ داخلِ ایران از همین صفحه رایگان است.",
         "demoAudioUrl": "/downloads/golouleh-kamran-rasoolzadeh.mp3",
         "downloadUrl": "/downloads/golouleh-kamran-rasoolzadeh.mp3",
+        "downloadFilename": "",
+        "pageTitle": "",
         "coverImage": "/images/releases/golouleh.jpg",
         "credits": [
           {

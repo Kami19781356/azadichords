@@ -121,6 +121,8 @@ function buildContent(lang) {
       // Free download — offered on the Persian site only (for listeners
       // inside Iran, where streaming platforms are blocked).
       downloadUrl: r.download_url || "",
+      downloadFilename: r.download_filename || "",
+      pageTitle: r.page_title || "",
       coverImage: r.cover_image || "",
       credits: (r.credits ?? []).map((c) => ({
         role: t(c, "role", lang),

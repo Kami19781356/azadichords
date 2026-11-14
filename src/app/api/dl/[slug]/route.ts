@@ -1,4 +1,4 @@
-import { appendFile, mkdir } from "node:fs/promises";
+import { appendFile, mkdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { NextRequest } from "next/server";
 import { content } from "@/lib/content";
@@ -27,6 +27,31 @@ export async function GET(
   } catch (err) {
     // A counting problem must never block the download.
     console.error("Download count failed:", err);
+  }
+
+  // A file of our own with a chosen download name is served from here, so
+  // the browser saves it under that name (the server copy keeps a clean
+  // slug). Anything else is a plain redirect to the file.
+  if (release.downloadFilename && release.downloadUrl.startsWith("/downloads/")) {
+    const file = path.join(process.cwd(), "public", path.normalize(release.downloadUrl));
+    if (file.startsWith(path.join(process.cwd(), "public", "downloads"))) {
+      try {
+        const body = await readFile(file);
+        const name = release.downloadFilename;
+        const ascii = name.replace(/[^\x20-\x7E]/g, "").replace(/["\\]/g, "") || `${slug}.mp3`;
+        return new Response(new Uint8Array(body), {
+          status: 200,
+          headers: {
+            "Content-Type": "audio/mpeg",
+            "Content-Length": String(body.length),
+            "Content-Disposition": `attachment; filename="${ascii}"; filename*=UTF-8''${encodeURIComponent(name)}`,
+            "Cache-Control": "no-store",
+          },
+        });
+      } catch (err) {
+        console.error("Download file read failed:", err);
+      }
+    }
   }
 
   return new Response(null, {

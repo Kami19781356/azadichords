@@ -32,6 +32,10 @@ export type Release = {
   description: string;
   demoAudioUrl: string;
   downloadUrl: string;
+  // Filename the browser saves the download as (optional).
+  downloadFilename: string;
+  // Overrides the release page <title> in both languages (optional).
+  pageTitle: string;
   coverImage: string;
   credits: { role: string; name: string }[];
   videoUrl: string;

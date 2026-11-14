@@ -43,7 +43,9 @@ export async function generateMetadata({
   if (!release) return {};
   const fa = locale === "fa";
   const base: Metadata = {
-    title: fa
+    title: release.pageTitle
+      ? release.pageTitle
+      : fa
       ? `«${release.title}» — ${ARTIST.fa} | آکوردهای آزادی`
       : `${release.title} — ${ARTIST.en} | Azadichords`,
     description: plain(release.description),
