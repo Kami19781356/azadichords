@@ -31,7 +31,7 @@ credits:
     role_fa: لیبل
     name_en: Azadichords
     name_fa: آکوردهای آزادی
-video_url: ""
+video_url: "https://youtu.be/_PsuFJgmioU"
 musicVideoCaption_en: "If I Die (Age Mordam) — official music video"
 musicVideoCaption_fa: "اگه مُردم — موزیک‌ویدیوی رسمی"
 tracks: []

@@ -218,7 +218,7 @@ export const content: Record<Locale, Content> = {
             "name": "Azadichords"
           }
         ],
-        "videoUrl": "",
+        "videoUrl": "https://youtu.be/_PsuFJgmioU",
         "videoCaption": "If I Die (Age Mordam) — official music video",
         "tracks": [],
         "streamingLinks": [],
@@ -789,7 +789,7 @@ export const content: Record<Locale, Content> = {
             "name": "آکوردهای آزادی"
           }
         ],
-        "videoUrl": "",
+        "videoUrl": "https://youtu.be/_PsuFJgmioU",
         "videoCaption": "اگه مُردم — موزیک‌ویدیوی رسمی",
         "tracks": [],
         "streamingLinks": [],
