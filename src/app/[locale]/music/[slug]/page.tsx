@@ -4,7 +4,7 @@ import ReleasePage from "@/components/sections/ReleasePage";
 import JsonLd from "@/components/JsonLd";
 import type { Locale } from "@/lib/content.types";
 import { content } from "@/lib/content";
-import { pageMeta, ORG_ID } from "@/lib/seo";
+import { pageMeta, ORG_ID, PERSON_ID } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 
 const ARTIST = { fa: "کامران رسول‌زاده", en: "Kamran Rasoolzadeh" } as const;
@@ -12,6 +12,21 @@ const ARTIST = { fa: "کامران رسول‌زاده", en: "Kamran Rasoolzadeh
 function find(locale: string, slug: string) {
   const loc: Locale = locale === "fa" ? "fa" : "en";
   return content[loc].releases.find((r) => r.slug === slug) ?? null;
+}
+
+function youtubeId(src: string | undefined): string | null {
+  if (!src) return null;
+  try {
+    const u = new URL(src);
+    const h = u.hostname.replace(/^www\./, "");
+    if (h === "youtu.be") return u.pathname.slice(1) || null;
+    if (h.endsWith("youtube.com") || h === "youtube-nocookie.com") {
+      return u.pathname.startsWith("/embed/")
+        ? u.pathname.split("/embed/")[1] || null
+        : u.searchParams.get("v");
+    }
+  } catch {}
+  return null;
 }
 
 function plain(html: string) {
@@ -60,6 +75,7 @@ export default async function ReleaseRoute({
   if (!release) notFound();
   const loc: Locale = locale === "fa" ? "fa" : "en";
   const url = `${SITE_URL}/${loc}/music/${slug}`;
+  const videoId = youtubeId(release.videoUrl);
   const other = content[loc === "fa" ? "en" : "fa"].releases.find(
     (r) => r.slug === slug,
   );
@@ -74,16 +90,34 @@ export default async function ReleaseRoute({
           description: plain(release.description),
           datePublished: release.releaseDate,
           inLanguage: "fa",
-          byArtist: { "@type": "Person", name: "Kamran Rasoolzadeh", alternateName: "کامران رسول‌زاده" },
-          composer: { "@type": "Person", name: "Kamran Rasoolzadeh" },
-          lyricist: { "@type": "Person", name: "Kamran Rasoolzadeh" },
-          producer: { "@type": "Person", name: "Kamran Rasoolzadeh" },
+          byArtist: { "@id": PERSON_ID },
+          composer: { "@id": PERSON_ID },
+          lyricist: { "@id": PERSON_ID },
+          producer: { "@id": PERSON_ID },
           publisher: { "@id": ORG_ID },
           image: release.coverImage ? `${SITE_URL}${release.coverImage}` : undefined,
           url,
           sameAs: release.streamingLinks.map((l) => l.url),
         }}
       />
+      {videoId && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            name: release.videoCaption || `${release.title} — ${ARTIST[loc]}`,
+            description: plain(release.description),
+            thumbnailUrl: release.coverImage
+              ? [`${SITE_URL}${release.coverImage}`]
+              : [`https://img.youtube.com/vi/${videoId}/hqdefault.jpg`],
+            uploadDate: release.releaseDate,
+            embedUrl: `https://www.youtube.com/embed/${videoId}`,
+            inLanguage: "fa",
+            creator: { "@id": PERSON_ID },
+            publisher: { "@id": ORG_ID },
+          }}
+        />
+      )}
       <JsonLd
         data={{
           "@context": "https://schema.org",

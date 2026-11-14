@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Music from "@/components/sections/Music";
 import type { Locale } from "@/lib/content.types";
-import { pageMeta, ORG_ID } from "@/lib/seo";
+import { pageMeta, ORG_ID, PERSON_ID } from "@/lib/seo";
 import { content } from "@/lib/content";
 import { SITE_URL } from "@/lib/site";
 import JsonLd from "@/components/JsonLd";
@@ -47,7 +47,7 @@ export default async function MusicPage({
             name: r.title,
             datePublished: r.releaseDate,
             inLanguage: "fa",
-            byArtist: { "@type": "Person", name: "Kamran Rasoolzadeh" },
+            byArtist: { "@id": PERSON_ID },
             publisher: { "@id": ORG_ID },
             image: r.coverImage ? `${SITE_URL}${r.coverImage}` : undefined,
             url: `${SITE_URL}/${loc}/music`,

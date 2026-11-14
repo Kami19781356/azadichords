@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Artists from "@/components/sections/Artists";
 import type { Locale } from "@/lib/content.types";
-import { pageMeta } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMeta, PERSON_ID } from "@/lib/seo";
+import { SITE_URL } from "@/lib/site";
 
 const meta: Record<Locale, Metadata> = {
   en: {
@@ -25,6 +27,25 @@ export async function generateMetadata({
   return pageMeta(meta[locale as Locale] ?? meta.en, locale, "/artists");
 }
 
-export default function ArtistsPage() {
-  return <Artists />;
+export default async function ArtistsPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const loc = locale === "fa" ? "fa" : "en";
+  return (
+    <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "ProfilePage",
+          url: `${SITE_URL}/${loc}/artists`,
+          inLanguage: loc,
+          mainEntity: { "@id": PERSON_ID },
+        }}
+      />
+      <Artists />
+    </>
+  );
 }

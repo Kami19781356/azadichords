@@ -10,7 +10,7 @@ import type { Locale } from "@/lib/content.types";
 import { SITE_URL, SITE_INDEXABLE } from "@/lib/site";
 import "../globals.css";
 import JsonLd from "@/components/JsonLd";
-import { ORG_ID } from "@/lib/seo";
+import { ORG_ID, personNode } from "@/lib/seo";
 
 const LOCALES: Locale[] = ["en", "fa"];
 
@@ -121,6 +121,7 @@ export default async function RootLayout({
                 inLanguage: ["en", "fa"],
                 publisher: { "@id": ORG_ID },
               },
+              personNode(),
             ],
           }}
         />

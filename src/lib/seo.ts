@@ -44,3 +44,27 @@ export function pageMeta(base: Metadata, locale: string, path: string): Metadata
 }
 
 export const ORG_ID = `${SITE_URL}/#organization`;
+export const PERSON_ID = `${SITE_URL}/#kamran-rasoolzadeh`;
+
+// One canonical "who is this" record for the artist. Every release, the
+// artist page and the music page point at it by @id, so search engines
+// connect all of the work to one name, in both scripts and spellings.
+export function personNode() {
+  return {
+    "@type": "Person",
+    "@id": PERSON_ID,
+    name: "Kamran Rasoolzadeh",
+    alternateName: [
+      "کامران رسول‌زاده",
+      "کامران رسول زاده",
+      "Kamran Rasoulzadeh",
+      "Kamran Rasulzadeh",
+    ],
+    jobTitle: ["Singer-songwriter", "Composer", "Poet"],
+    description:
+      "Iranian poet, composer and singer-songwriter; first artist of Azadichords.",
+    url: `${SITE_URL}/en/artists`,
+    image: `${SITE_URL}/images/artists/kamran-rasoolzadeh.jpg`,
+    sameAs: ["https://t.me/kamranpopchannel"],
+  };
+}
