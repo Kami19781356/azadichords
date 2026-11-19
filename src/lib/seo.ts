@@ -44,6 +44,13 @@ export function pageMeta(base: Metadata, locale: string, path: string): Metadata
 }
 
 export const ORG_ID = `${SITE_URL}/#organization`;
+// Google wants VideoObject.uploadDate as a full date-time with a time
+// zone. Release dates are plain days (YYYY-MM-DD): pin them to noon UTC,
+// which is the same calendar day in Paris and in Tehran.
+export function isoDateTime(date: string): string {
+  return /^\d{4}-\d{2}-\d{2}$/.test(date) ? `${date}T12:00:00Z` : date;
+}
+
 export const PERSON_ID = `${SITE_URL}/#kamran-rasoolzadeh`;
 
 // One canonical "who is this" record for the artist. Every release, the

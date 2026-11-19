@@ -4,7 +4,7 @@ import ReleasePage from "@/components/sections/ReleasePage";
 import JsonLd from "@/components/JsonLd";
 import type { Locale } from "@/lib/content.types";
 import { content } from "@/lib/content";
-import { pageMeta, ORG_ID, PERSON_ID } from "@/lib/seo";
+import { pageMeta, ORG_ID, PERSON_ID, isoDateTime } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 
 const ARTIST = { fa: "کامران رسول‌زاده", en: "Kamran Rasoolzadeh" } as const;
@@ -112,7 +112,7 @@ export default async function ReleaseRoute({
             thumbnailUrl: release.coverImage
               ? [`${SITE_URL}${release.coverImage}`]
               : [`https://img.youtube.com/vi/${videoId}/hqdefault.jpg`],
-            uploadDate: release.releaseDate,
+            uploadDate: isoDateTime(release.releaseDate),
             embedUrl: `https://www.youtube.com/embed/${videoId}`,
             inLanguage: "fa",
             creator: { "@id": PERSON_ID },
