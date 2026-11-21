@@ -36,6 +36,15 @@ export type Release = {
   downloadFilename: string;
   // Overrides the release page <title> in both languages (optional).
   pageTitle: string;
+  // Optional: a dedication line, the lyrics (Persian and English, shown
+  // together) and a pre-save link for a release that is not in stores yet.
+  dedication: string;
+  lyricsFa: string;
+  lyricsEn: string;
+  presaveUrl: string;
+  // YYYY-MM-DD the release reaches stores; from then on the same link
+  // is labelled as a listen link instead of a pre-save.
+  presaveUntil: string;
   coverImage: string;
   credits: { role: string; name: string }[];
   videoUrl: string;

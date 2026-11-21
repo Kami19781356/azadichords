@@ -123,6 +123,12 @@ function buildContent(lang) {
       downloadUrl: r.download_url || "",
       downloadFilename: r.download_filename || "",
       pageTitle: r.page_title || "",
+      dedication: t(r, "dedication", lang) || "",
+      // Lyrics are shown in both languages on both sites.
+      lyricsFa: (r.lyrics_fa || "").trim(),
+      lyricsEn: (r.lyrics_en || "").trim(),
+      presaveUrl: r.presave_url || "",
+      presaveUntil: r.presave_until || "",
       coverImage: r.cover_image || "",
       credits: (r.credits ?? []).map((c) => ({
         role: t(c, "role", lang),

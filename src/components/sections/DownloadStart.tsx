@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { useContent } from "@/lib/ContentProvider";
 import VideoPlayer from "@/components/VideoPlayer";
+import { Dedication, PresaveButton, Lyrics } from "@/components/ReleaseExtras";
 import { useLocale, localizeHref } from "@/lib/locale";
 import { reveal, staggerParent, staggerChild } from "@/lib/motionVariants";
 
@@ -48,6 +49,11 @@ export default function DownloadStart({ slug }: { slug: string }) {
         <p className="m-0 mb-8 text-lg leading-[1.8] text-paper/70">
           {url ? d.body : d.unavailable}
         </p>
+        {release.dedication && (
+          <div className="mb-8">
+            <Dedication release={release} />
+          </div>
+        )}
         {url && (
           <a
             href={href}
@@ -73,7 +79,23 @@ export default function DownloadStart({ slug }: { slug: string }) {
             </p>
           </div>
         )}
+        {release.presaveUrl && (
+          <div className="mt-8">
+            <PresaveButton release={release} />
+          </div>
+        )}
       </motion.div>
+
+      {release.coverImage && (
+        <motion.div {...reveal} className="max-w-[420px]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={release.coverImage}
+            alt={release.coverImageCaption || release.title}
+            className="block aspect-square w-full rounded object-cover"
+          />
+        </motion.div>
+      )}
 
       {release.videoUrl && (
         <motion.div {...reveal} className="max-w-[860px]">
@@ -85,6 +107,12 @@ export default function DownloadStart({ slug }: { slug: string }) {
             caption={release.videoCaption || release.title}
             poster={release.coverImage || undefined}
           />
+        </motion.div>
+      )}
+
+      {(release.lyricsFa || release.lyricsEn) && (
+        <motion.div {...reveal} className="max-w-[960px]">
+          <Lyrics release={release} />
         </motion.div>
       )}
 

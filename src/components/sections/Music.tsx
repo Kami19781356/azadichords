@@ -1,5 +1,6 @@
 "use client";
 
+import { Dedication, PresaveButton, Lyrics } from "@/components/ReleaseExtras";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { useContent } from "@/lib/ContentProvider";
@@ -181,7 +182,15 @@ export function Spotlight({
           />
         </div>
 
+        <Dedication release={release} />
+
         <DownloadButton release={release} />
+
+        {release.presaveUrl && (
+          <div>
+            <PresaveButton release={release} />
+          </div>
+        )}
 
         <div>
           <div className="mb-3 text-[13px] tracking-[0.15em] text-paper/40 uppercase">
@@ -217,6 +226,8 @@ export function Spotlight({
             />
           </div>
         )}
+
+        {asPage && <Lyrics release={release} />}
 
         <Credits release={release} />
 

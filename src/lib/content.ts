@@ -55,8 +55,8 @@ export const content: Record<Locale, Content> = {
       },
       "scrollHint": "(Scroll for more)",
       "promoBar": {
-        "label": "New single «If I Die» — out now",
-        "href": "/music/age-mordam"
+        "label": "New: «If I Die» — Concert Version",
+        "href": "/music/age-mordam-concert"
       }
     },
     "manifesto": {
@@ -189,6 +189,48 @@ export const content: Record<Locale, Content> = {
     ],
     "releases": [
       {
+        "slug": "age-mordam-concert",
+        "title": "If I Die (Concert Version)",
+        "catalogNumber": "",
+        "type": "single",
+        "artist": "kamran-rasoolzadeh",
+        "status": "out_now",
+        "releaseDate": "2026-11-21",
+        "coverImageCaption": "«اگه مُردم» — نسخه‌ی کنسرتی / If I Die — Concert Version",
+        "tagline": "The concert version of «If I Die» — Kamran Rasoolzadeh",
+        "description": "«Age Mordam» (If I Die), in its concert version — the newest release by Kamran Rasoolzadeh on Azadichords.",
+        "demoAudioUrl": "/downloads/kamran-rasoolzadeh-if-i-die-concert.mp3",
+        "downloadUrl": "/downloads/kamran-rasoolzadeh-if-i-die-concert.mp3",
+        "downloadFilename": "Kamran Rasoolzadeh - If I Die (Concert Version).mp3",
+        "pageTitle": "«اگه مُردم / If I Die» (Concert Version) — Kamran Rasoolzadeh",
+        "dedication": "For the fallen of our homeland, their families, and the grieving people of Iran",
+        "lyricsFa": "اگه مُردم، بگو بارون بزنه\nبه همه بگو که این عشق منه\nبه همه بگو که عاشقت بودم\nبگو هیشکی نمیدونه جز خودم\n\nاگه مُردم، به تنم عطر بزن\nنذار دستام بوی کافور بدن\nنذار مادرم زیاد گریه کنه\nبذار روشونه تو هِق بزنه\n\nاگه مُردم، تو برام فروغ بخون\nیکمی بیشتر پیش من بمون\nوقتی رفتن واسَم آهنگ بذار\nآینه و شمعدونی رو سنگ بذار\nبذار روشن بمونه یه دونه شمع\nآخه بی تو از شبا میترسم\nبذار فِک کنم که پیشت هستم\n\nاگه مُردم، به خودت سخت نگیر\nبه خوابت سر میزنم یه دل سیر\nبده ابروهات و زود بردارن\nروی ریشه ی موهات رنگ بذارن\nیه کتونی کنار سرم بذار\nاین دفعه تیر نخورم وقت فرار\nبه همه بگو که باز زنده میشم\nدوباره با هم میریم سر قرار\n\nاگه مُردم، تو برام فروغ بخون\nیکمی بیشتر پیش من بمون\nوقتی رفتن واسَم آهنگ بذار\nآینه و شمعدونی رو سنگ بذار\nبذار روشن بمونه یه دونه شمع\nآخه بی تو از شبا میترسم\nبذار فِک کنم که پیشت هستم",
+        "lyricsEn": "If I die, tell the rain to fall\nTell everyone, this is my love\nTell everyone I loved you\nSay no one knows it but me\n\nIf I die, put perfume on my body\nDon't let my hands smell of camphor\nDon't let my mother cry too much\nLet her sob on your shoulder\n\nIf I die, read me Forough\nStay with me a little longer\nWhen they have gone, play me a song\nLay a mirror and candlesticks on my stone\nLet one candle keep burning\nWithout you, I am afraid of the nights\nLet me believe I am still with you\n\nIf I die, don't be hard on yourself\nI'll come to your dreams, as long as you need\nGo have your brows done soon\nand color the roots of your hair\nLeave a pair of sneakers by my head\nso this time I'm not shot as I run\nTell everyone I will live again\nand once more, we'll meet like before\n\nIf I die, read me Forough\nStay with me a little longer\nWhen they have gone, play me a song\nLay a mirror and candlesticks on my stone\nLet one candle keep burning\nWithout you, I am afraid of the nights\nLet me believe I am still with you",
+        "presaveUrl": "https://distrokid.com/hyperfollow/kamranrasoolzadeh/if-i-die-concert-version",
+        "presaveUntil": "2026-11-27",
+        "coverImage": "/images/releases/age-mordam-concert.jpg",
+        "credits": [
+          {
+            "role": "Words & Music",
+            "name": "Kamran Rasoolzadeh"
+          },
+          {
+            "role": "Music Producer",
+            "name": "Kamran Rasoolzadeh"
+          },
+          {
+            "role": "Label",
+            "name": "Azadichords"
+          }
+        ],
+        "videoUrl": "https://youtu.be/0D7g-tNv9WM",
+        "videoCaption": "If I Die (Concert Version) — official music video",
+        "tracks": [],
+        "streamingLinks": [],
+        "supportTierLink": true,
+        "purchaseNote": "Stream it everywhere — and stand behind the work."
+      },
+      {
         "slug": "age-mordam",
         "title": "If I Die (Age Mordam)",
         "catalogNumber": "",
@@ -203,6 +245,11 @@ export const content: Record<Locale, Content> = {
         "downloadUrl": "/downloads/kamran-rasoolzadeh-if-i-die.mp3",
         "downloadFilename": "Kamran Rasoolzadeh - If I Die (Age Mordam).mp3",
         "pageTitle": "«اگه مُردم / If I Die» — Kamran Rasoolzadeh",
+        "dedication": "",
+        "lyricsFa": "",
+        "lyricsEn": "",
+        "presaveUrl": "",
+        "presaveUntil": "",
         "coverImage": "/images/releases/age-mordam.jpg",
         "credits": [
           {
@@ -240,6 +287,11 @@ export const content: Record<Locale, Content> = {
         "downloadUrl": "/downloads/golouleh-kamran-rasoolzadeh.mp3",
         "downloadFilename": "",
         "pageTitle": "",
+        "dedication": "",
+        "lyricsFa": "",
+        "lyricsEn": "",
+        "presaveUrl": "",
+        "presaveUntil": "",
         "coverImage": "/images/releases/golouleh.jpg",
         "credits": [
           {
@@ -626,8 +678,8 @@ export const content: Record<Locale, Content> = {
       },
       "scrollHint": "(برای ادامه اسکرول کنید)",
       "promoBar": {
-        "label": "«اگه مُردم» منتشر شد · دانلودِ رایگان",
-        "href": "/music/age-mordam"
+        "label": "«اگه مُردم» — نسخه‌ی کنسرتی منتشر شد · دانلودِ رایگان",
+        "href": "/music/age-mordam-concert"
       }
     },
     "manifesto": {
@@ -760,6 +812,48 @@ export const content: Record<Locale, Content> = {
     ],
     "releases": [
       {
+        "slug": "age-mordam-concert",
+        "title": "اگه مُردم (نسخه‌ی کنسرتی)",
+        "catalogNumber": "",
+        "type": "single",
+        "artist": "kamran-rasoolzadeh",
+        "status": "out_now",
+        "releaseDate": "2026-11-21",
+        "coverImageCaption": "«اگه مُردم» — نسخه‌ی کنسرتی / If I Die — Concert Version",
+        "tagline": "نسخه‌ی کنسرتیِ «اگه مُردم» — کامران رسول‌زاده",
+        "description": "«اگه مُردم»، این بار در نسخه‌ی کنسرتی؛ تازه‌ترین انتشارِ کامران رسول‌زاده با آکوردهای آزادی. دانلودش برای مخاطبانِ داخلِ ایران از همین صفحه رایگان است.",
+        "demoAudioUrl": "/downloads/kamran-rasoolzadeh-if-i-die-concert.mp3",
+        "downloadUrl": "/downloads/kamran-rasoolzadeh-if-i-die-concert.mp3",
+        "downloadFilename": "Kamran Rasoolzadeh - If I Die (Concert Version).mp3",
+        "pageTitle": "«اگه مُردم / If I Die» (Concert Version) — Kamran Rasoolzadeh",
+        "dedication": "تقدیم به جاویدنامانِ وطن، بازماندگانشان و مردمِ داغدارِ ایران",
+        "lyricsFa": "اگه مُردم، بگو بارون بزنه\nبه همه بگو که این عشق منه\nبه همه بگو که عاشقت بودم\nبگو هیشکی نمیدونه جز خودم\n\nاگه مُردم، به تنم عطر بزن\nنذار دستام بوی کافور بدن\nنذار مادرم زیاد گریه کنه\nبذار روشونه تو هِق بزنه\n\nاگه مُردم، تو برام فروغ بخون\nیکمی بیشتر پیش من بمون\nوقتی رفتن واسَم آهنگ بذار\nآینه و شمعدونی رو سنگ بذار\nبذار روشن بمونه یه دونه شمع\nآخه بی تو از شبا میترسم\nبذار فِک کنم که پیشت هستم\n\nاگه مُردم، به خودت سخت نگیر\nبه خوابت سر میزنم یه دل سیر\nبده ابروهات و زود بردارن\nروی ریشه ی موهات رنگ بذارن\nیه کتونی کنار سرم بذار\nاین دفعه تیر نخورم وقت فرار\nبه همه بگو که باز زنده میشم\nدوباره با هم میریم سر قرار\n\nاگه مُردم، تو برام فروغ بخون\nیکمی بیشتر پیش من بمون\nوقتی رفتن واسَم آهنگ بذار\nآینه و شمعدونی رو سنگ بذار\nبذار روشن بمونه یه دونه شمع\nآخه بی تو از شبا میترسم\nبذار فِک کنم که پیشت هستم",
+        "lyricsEn": "If I die, tell the rain to fall\nTell everyone, this is my love\nTell everyone I loved you\nSay no one knows it but me\n\nIf I die, put perfume on my body\nDon't let my hands smell of camphor\nDon't let my mother cry too much\nLet her sob on your shoulder\n\nIf I die, read me Forough\nStay with me a little longer\nWhen they have gone, play me a song\nLay a mirror and candlesticks on my stone\nLet one candle keep burning\nWithout you, I am afraid of the nights\nLet me believe I am still with you\n\nIf I die, don't be hard on yourself\nI'll come to your dreams, as long as you need\nGo have your brows done soon\nand color the roots of your hair\nLeave a pair of sneakers by my head\nso this time I'm not shot as I run\nTell everyone I will live again\nand once more, we'll meet like before\n\nIf I die, read me Forough\nStay with me a little longer\nWhen they have gone, play me a song\nLay a mirror and candlesticks on my stone\nLet one candle keep burning\nWithout you, I am afraid of the nights\nLet me believe I am still with you",
+        "presaveUrl": "https://distrokid.com/hyperfollow/kamranrasoolzadeh/if-i-die-concert-version",
+        "presaveUntil": "2026-11-27",
+        "coverImage": "/images/releases/age-mordam-concert.jpg",
+        "credits": [
+          {
+            "role": "ترانه و آهنگ",
+            "name": "کامران رسول‌زاده"
+          },
+          {
+            "role": "تهیه‌کننده‌ی موسیقی",
+            "name": "کامران رسول‌زاده"
+          },
+          {
+            "role": "لیبل",
+            "name": "آکوردهای آزادی"
+          }
+        ],
+        "videoUrl": "https://youtu.be/0D7g-tNv9WM",
+        "videoCaption": "اگه مُردم (نسخه‌ی کنسرتی) — موزیک‌ویدیوی رسمی",
+        "tracks": [],
+        "streamingLinks": [],
+        "supportTierLink": true,
+        "purchaseNote": "اگر بیرونِ ایران هستی، با شنیدن در پلتفرم‌ها و حمایت از هنرمند کنارِ این کار باش."
+      },
+      {
         "slug": "age-mordam",
         "title": "اگه مُردم",
         "catalogNumber": "",
@@ -774,6 +868,11 @@ export const content: Record<Locale, Content> = {
         "downloadUrl": "/downloads/kamran-rasoolzadeh-if-i-die.mp3",
         "downloadFilename": "Kamran Rasoolzadeh - If I Die (Age Mordam).mp3",
         "pageTitle": "«اگه مُردم / If I Die» — Kamran Rasoolzadeh",
+        "dedication": "",
+        "lyricsFa": "",
+        "lyricsEn": "",
+        "presaveUrl": "",
+        "presaveUntil": "",
         "coverImage": "/images/releases/age-mordam.jpg",
         "credits": [
           {
@@ -811,6 +910,11 @@ export const content: Record<Locale, Content> = {
         "downloadUrl": "/downloads/golouleh-kamran-rasoolzadeh.mp3",
         "downloadFilename": "",
         "pageTitle": "",
+        "dedication": "",
+        "lyricsFa": "",
+        "lyricsEn": "",
+        "presaveUrl": "",
+        "presaveUntil": "",
         "coverImage": "/images/releases/golouleh.jpg",
         "credits": [
           {
