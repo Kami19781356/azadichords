@@ -55,8 +55,8 @@ export const content: Record<Locale, Content> = {
       },
       "scrollHint": "(Scroll for more)",
       "promoBar": {
-        "label": "New: «If I Die» — Concert Version",
-        "href": "/music/age-mordam-concert"
+        "label": "New song «Radde KHOON» (Trail of Blood) — out now",
+        "href": "/music/radde-khoon"
       }
     },
     "manifesto": {
@@ -188,6 +188,48 @@ export const content: Record<Locale, Content> = {
       }
     ],
     "releases": [
+      {
+        "slug": "radde-khoon",
+        "title": "Radde KHOON (Trail of Blood)",
+        "catalogNumber": "",
+        "type": "single",
+        "artist": "kamran-rasoolzadeh",
+        "status": "out_now",
+        "releaseDate": "2026-11-29",
+        "coverImageCaption": "«ردِ خون» / Radde KHOON (Trail of Blood) — Kamran Rasoolzadeh",
+        "tagline": "A lullaby for the fallen — Kamran Rasoolzadeh",
+        "description": "Radde KHOON (Trail of Blood), a new song by Kamran Rasoolzadeh: a lullaby for the fallen, dedicated to the mothers who seek justice.",
+        "demoAudioUrl": "/downloads/kamran-rasoolzadeh-radde-khoon.mp3",
+        "downloadUrl": "/downloads/kamran-rasoolzadeh-radde-khoon.mp3",
+        "downloadFilename": "Kamran Rasoolzadeh - Radde KHOON.mp3",
+        "pageTitle": "«ردِ خون / Radde KHOON» (Trail of Blood) — Kamran Rasoolzadeh",
+        "dedication": "Dedicated to the mothers who seek justice",
+        "lyricsFa": "",
+        "lyricsEn": "",
+        "presaveUrl": "",
+        "presaveUntil": "",
+        "coverImage": "/images/releases/radde-khoon.jpg",
+        "credits": [
+          {
+            "role": "Words & Music",
+            "name": "Kamran Rasoolzadeh"
+          },
+          {
+            "role": "Music Producer",
+            "name": "Kamran Rasoolzadeh"
+          },
+          {
+            "role": "Label",
+            "name": "Azadichords"
+          }
+        ],
+        "videoUrl": "",
+        "videoCaption": "Radde KHOON (Trail of Blood) — official music video",
+        "tracks": [],
+        "streamingLinks": [],
+        "supportTierLink": true,
+        "purchaseNote": "Stream it everywhere — and stand behind the work."
+      },
       {
         "slug": "age-mordam-concert",
         "title": "If I Die (Concert Version)",
@@ -678,8 +720,8 @@ export const content: Record<Locale, Content> = {
       },
       "scrollHint": "(برای ادامه اسکرول کنید)",
       "promoBar": {
-        "label": "«اگه مُردم» — نسخه‌ی کنسرتی منتشر شد · دانلودِ رایگان",
-        "href": "/music/age-mordam-concert"
+        "label": "«ردِ خون» منتشر شد · دانلودِ رایگان",
+        "href": "/music/radde-khoon"
       }
     },
     "manifesto": {
@@ -811,6 +853,48 @@ export const content: Record<Locale, Content> = {
       }
     ],
     "releases": [
+      {
+        "slug": "radde-khoon",
+        "title": "ردِ خون",
+        "catalogNumber": "",
+        "type": "single",
+        "artist": "kamran-rasoolzadeh",
+        "status": "out_now",
+        "releaseDate": "2026-11-29",
+        "coverImageCaption": "«ردِ خون» / Radde KHOON (Trail of Blood) — Kamran Rasoolzadeh",
+        "tagline": "لالایی‌ای برای جاویدنامان — کامران رسول‌زاده",
+        "description": "«ردِ خون»، تازه‌ترین ترانه‌ی کامران رسول‌زاده؛ لالایی‌ای برای جاویدنامان، تقدیم به مادرانِ دادخواه.",
+        "demoAudioUrl": "/downloads/kamran-rasoolzadeh-radde-khoon.mp3",
+        "downloadUrl": "/downloads/kamran-rasoolzadeh-radde-khoon.mp3",
+        "downloadFilename": "Kamran Rasoolzadeh - Radde KHOON.mp3",
+        "pageTitle": "«ردِ خون / Radde KHOON» (Trail of Blood) — Kamran Rasoolzadeh",
+        "dedication": "تقدیم به مادرانِ دادخواه",
+        "lyricsFa": "",
+        "lyricsEn": "",
+        "presaveUrl": "",
+        "presaveUntil": "",
+        "coverImage": "/images/releases/radde-khoon.jpg",
+        "credits": [
+          {
+            "role": "ترانه و آهنگ",
+            "name": "کامران رسول‌زاده"
+          },
+          {
+            "role": "تهیه‌کننده‌ی موسیقی",
+            "name": "کامران رسول‌زاده"
+          },
+          {
+            "role": "لیبل",
+            "name": "آکوردهای آزادی"
+          }
+        ],
+        "videoUrl": "",
+        "videoCaption": "ردِ خون — موزیک‌ویدیوی رسمی",
+        "tracks": [],
+        "streamingLinks": [],
+        "supportTierLink": true,
+        "purchaseNote": "اگر بیرونِ ایران هستی، با شنیدن در پلتفرم‌ها و حمایت از هنرمند کنارِ این کار باش."
+      },
       {
         "slug": "age-mordam-concert",
         "title": "اگه مُردم (نسخه‌ی کنسرتی)",

@@ -13,9 +13,37 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const release = getContent("fa").releases.find((r) => r.slug === slug);
+  const title = release
+    ? `دانلودِ «${release.title}» — آکوردهای آزادی`
+    : "دانلود — آکوردهای آزادی";
+  if (!release) return { title, robots: { index: false, follow: true } };
+  // This is the link shared in bios and video descriptions, so its preview
+  // carries the song's own text and cover. Search engines index the song
+  // page instead (canonical), not this auto-download page.
+  const description = release.description.replace(/<[^>]+>/g, "").trim();
+  const image = release.coverImage
+    ? { url: release.coverImage, width: 1080, height: 1080, alt: release.title }
+    : undefined;
   return {
-    title: release ? `دانلودِ «${release.title}» — آکوردهای آزادی` : "دانلود — آکوردهای آزادی",
+    title,
+    description,
     robots: { index: false, follow: true },
+    alternates: { canonical: `/fa/music/${release.slug}` },
+    openGraph: {
+      type: "music.song",
+      siteName: "Azadichords",
+      locale: "fa_IR",
+      url: `/fa/download/${release.slug}`,
+      title,
+      description,
+      ...(image ? { images: [image] } : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      ...(image ? { images: [image.url] } : {}),
+    },
   };
 }
 
