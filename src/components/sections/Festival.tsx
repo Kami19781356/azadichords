@@ -118,6 +118,11 @@ function KeyDates() {
               )}
             >
               {d.label}
+              {d.badge && (
+                <span className="ms-2 rounded-full border border-gold/60 px-2 py-0.5 text-[11px] tracking-[0.08em] text-gold">
+                  {d.badge}
+                </span>
+              )}
             </span>
           </motion.li>
         ))}

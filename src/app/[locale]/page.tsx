@@ -7,19 +7,33 @@ import Support from "@/components/sections/Support";
 import Contact from "@/components/sections/Contact";
 import type { Locale } from "@/lib/content.types";
 import { pageMeta } from "@/lib/seo";
+import { getContent } from "@/lib/getContent";
 
-const meta: Record<Locale, Metadata> = {
-  en: {
-    title: "Azadichords — Independent Label & Song Festival, Greater Paris",
-    description:
-      "A home for free voices: an independent label and a song festival. New single «Golouleh» out now. Festival February 26–27, 2027 in Chantilly · Greater Paris.",
-  },
-  fa: {
-    title: "آکوردهای آزادی — لیبل و جشنواره‌ی ترانه، پاریس بزرگ",
-    description:
-      "خانه‌ای برای صداهای آزاد: لیبلی مستقل و جشنواره‌ی ترانه. «گلوله» منتشر شد و دانلودش برای مخاطبانِ داخلِ ایران رایگان است.",
-  },
-};
+// The home description names the newest released song, so it stays current
+// with every release without editing this file.
+function latestTitle(loc: Locale): string {
+  const out = getContent(loc)
+    .releases.filter((r) => r.status === "out_now")
+    .sort((a, b) => b.releaseDate.localeCompare(a.releaseDate));
+  return out[0]?.title ?? "";
+}
+
+function meta(loc: Locale): Metadata {
+  const song = latestTitle(loc);
+  return loc === "fa"
+    ? {
+        title: "آکوردهای آزادی — لیبل و جشنواره‌ی ترانه، پاریس بزرگ",
+        description: `خانه‌ای برای صداهای آزاد: لیبلی مستقل و جشنواره‌ی ترانه.${
+          song ? ` تازه‌ترین ترانه: «${song}»؛ دانلودش برای مخاطبانِ داخلِ ایران رایگان است.` : ""
+        } جشنواره: ۲۷ فوریه ۲۰۲۷ در شانتیی، پاریس بزرگ.`,
+      }
+    : {
+        title: "Azadichords — Independent Label & Song Festival, Greater Paris",
+        description: `A home for free voices: an independent label and a song festival.${
+          song ? ` New song «${song}» out now.` : ""
+        } Festival February 27, 2027 in Chantilly · Greater Paris.`,
+      };
+}
 
 export async function generateMetadata({
   params,
@@ -27,7 +41,8 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  return pageMeta(meta[locale as Locale] ?? meta.en, locale, "");
+  const loc: Locale = locale === "fa" ? "fa" : "en";
+  return pageMeta(meta(loc), loc, "");
 }
 
 export default function Home() {

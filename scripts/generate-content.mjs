@@ -314,6 +314,7 @@ function buildContent(lang) {
         date: String(d.date),
         endDate: d.endDate ? String(d.endDate) : "",
         label: t(d, "label", lang),
+        badge: t(d, "badge", lang) || "",
         highlight: !!d.highlight,
       })),
       datesNote: t(festival, "datesNote", lang) || "",

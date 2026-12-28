@@ -97,6 +97,8 @@ export type FestivalDate = {
   date: string;
   endDate: string;
   label: string;
+  // Optional short tag shown after the label, e.g. "Extended".
+  badge: string;
   highlight: boolean;
 };
 

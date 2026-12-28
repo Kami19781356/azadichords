@@ -417,7 +417,7 @@ export const content: Record<Locale, Content> = {
         "The song must be your own work (or sent with its author's permission).",
         "A stage name is enough. Your real name is not required.",
         "For a demo, share a link — Google Drive, WeTransfer, SoundCloud or similar. Files are not uploaded to this site.",
-        "Deadline — December 27, 2026. Submitting is free."
+        "Deadline — February 14, 2027 (extended). Submitting is free."
       ],
       "safetyNote": "If you are writing from inside Iran: use an email address that is not tied to your real name. We never publish anything about you without your explicit consent, and this site uses no tracking or analytics.",
       "sectionOptions": {
@@ -441,7 +441,7 @@ export const content: Record<Locale, Content> = {
       "consentAlbum": "If selected, I give Azadichords a non-exclusive permission to produce this song and release it on an Azadichords album. I am credited as its author and keep ownership of my work; final terms are agreed in writing with each selected artist.",
       "submit": "Send my song",
       "sending": "Sending…",
-      "successMessage": "Received. Thank you — every song is read and listened to. Selections are announced on January 15, 2027.",
+      "successMessage": "Received. Thank you — every song is read and listened to. The nine winning songs are announced at the closing night, February 27, 2027.",
       "errorMessage": "Something went wrong. Please try again in a few minutes, or email the song to info@azadichords.com.",
       "closedMessage": "Submissions open on October 19, 2026. Come back then — the form will be ready for your song.",
       "generalNote": "Making a music video instead? The general section — love, social and spiritual music videos from anywhere — takes submissions through FilmFreeway.",
@@ -480,7 +480,7 @@ export const content: Record<Locale, Content> = {
         {
           "name": "03",
           "title": "Be in the Room",
-          "description": "February 26–27, 2027 in Paris — screenings, the awards, and a live music performance on closing night.",
+          "description": "February 27, 2027 in Chantilly, Greater Paris — screenings, the awards, and a live music performance on closing night.",
           "cta": {
             "label": "The festival →",
             "href": "/festival"
@@ -519,7 +519,8 @@ export const content: Record<Locale, Content> = {
           "points": [
             "Host: YOUALITY International Short Film Festival, Chantilly · Greater Paris",
             "Awards: the festival statuette and honorary diplomas",
-            "Submit through the festival's FilmFreeway page"
+            "Submit through the festival's FilmFreeway page",
+            "Submissions closed on December 27, 2026. Selection announced on January 15, 2027."
           ],
           "cta": {
             "label": "Submit a music video →",
@@ -574,24 +575,28 @@ export const content: Record<Locale, Content> = {
           "date": "2026-10-19",
           "endDate": "",
           "label": "Submissions open",
+          "badge": "",
           "highlight": false
         },
         {
-          "date": "2026-12-27",
+          "date": "2027-02-14",
           "endDate": "",
           "label": "Song-sections deadline",
+          "badge": "Extended",
           "highlight": false
         },
         {
-          "date": "2027-01-15",
+          "date": "2027-02-27",
           "endDate": "",
-          "label": "Selections announced",
+          "label": "The nine winning songs announced at the closing night",
+          "badge": "",
           "highlight": false
         },
         {
-          "date": "2027-02-26",
-          "endDate": "2027-02-27",
+          "date": "2027-02-27",
+          "endDate": "",
           "label": "The festival, Chantilly · Greater Paris",
+          "badge": "",
           "highlight": true
         }
       ],
@@ -600,14 +605,9 @@ export const content: Record<Locale, Content> = {
       "programmeTitle": "Programme",
       "programme": [
         {
-          "date": "2027-02-26",
-          "title": "Screenings & Listening",
-          "description": "The selected music videos of the general section, and the selected songs of the two song sections."
-        },
-        {
           "date": "2027-02-27",
-          "title": "Closing Night — Awards & Live Performance",
-          "description": "The festival statuettes and honorary diplomas, the nine winning songs of the «Freedom Chords» album — and a live music performance."
+          "title": "Screenings, Listening & Closing Night",
+          "description": "The selected music videos of the general section and the selected songs of the two song sections; then the closing night — the festival statuettes and honorary diplomas, the nine winning songs of the «Freedom Chords» album, and a live music performance."
         }
       ],
       "juryTitle": "Jury",
@@ -1082,7 +1082,7 @@ export const content: Record<Locale, Content> = {
         "ترانه باید اثرِ خودت باشد، یا با اجازه‌ی صاحبِ اثر فرستاده شود.",
         "نامِ هنری کافی است و نامِ واقعی لازم نیست.",
         "اگر دمو داری، لینکش را بگذار (گوگل‌درایو، WeTransfer، ساوندکلاود یا هر سرویسِ مشابه). فایلی روی این سایت آپلود نمی‌شود.",
-        "مهلتِ ارسال ۲۷ دسامبر ۲۰۲۶ (۶ دی ۱۴۰۵) است و ارسال رایگان است."
+        "مهلتِ ارسال ۱۴ فوریهٔ ۲۰۲۷ (۲۵ بهمن ۱۴۰۵) است (تمدید شد) و ارسال رایگان است."
       ],
       "safetyNote": "اگر داخلِ ایران هستی، از ایمیلی استفاده کن که به نامِ واقعی‌ات نیست. ما هیچ اطلاعاتی از تو را بدون رضایتِ صریحِ خودت منتشر نمی‌کنیم، و این سایت هیچ ابزارِ ردیابی یا آنالیتیکسی ندارد.",
       "sectionOptions": {
@@ -1106,7 +1106,7 @@ export const content: Record<Locale, Content> = {
       "consentAlbum": "اگر ترانه‌ام برگزیده شود، به آکوردهای آزادی اجازه‌ی غیرانحصاری می‌دهم که آن را تولید کند و در یک آلبومِ آکوردهای آزادی منتشر کند. نامم به‌عنوانِ صاحبِ اثر درج می‌شود و مالکیتِ اثر نزدِ خودم می‌ماند. شرایطِ نهایی با هر برگزیده به‌صورتِ کتبی توافق می‌شود.",
       "submit": "ارسالِ ترانه",
       "sending": "در حالِ ارسال…",
-      "successMessage": "دریافت شد، ممنون. همه‌ی ترانه‌ها خوانده و شنیده می‌شوند. آثارِ برگزیده ۱۵ ژانویه ۲۰۲۷ (۲۵ دی ۱۴۰۵) اعلام می‌شوند.",
+      "successMessage": "دریافت شد، ممنون. همه‌ی ترانه‌ها خوانده و شنیده می‌شوند. نُه ترانه‌ی برگزیده ۲۷ فوریهٔ ۲۰۲۷ (۸ اسفند ۱۴۰۵) در شبِ اختتامیه اعلام می‌شوند.",
       "errorMessage": "مشکلی پیش آمد. چند دقیقه‌ی دیگر دوباره امتحان کن، یا ترانه را به info@azadichords.com ایمیل کن.",
       "closedMessage": "ارسالِ ترانه از ۱۹ اکتبر ۲۰۲۶ (۲۷ مهر ۱۴۰۵) آغاز می‌شود. همان روز برگرد؛ فرم برای ترانه‌ی تو آماده است.",
       "generalNote": "موزیک‌ویدیو ساخته‌ای؟ بخشِ عمومی (موزیک‌ویدیوهای عاشقانه، اجتماعی و معنوی از هر جای جهان) آثار را از طریقِ صفحه‌ی تماس می‌پذیرد؛ نیازی به پرداختِ هزینه نیست.",
@@ -1145,7 +1145,7 @@ export const content: Record<Locale, Content> = {
         {
           "name": "03",
           "title": "در سالن باشید",
-          "description": "۲۶ و ۲۷ فوریه ۲۰۲۷ (۷ و ۸ اسفند ۱۴۰۵) در پاریس، با نمایش و شنیدنِ آثار، اهدای جوایز و اجرای زنده‌ی موسیقی در شبِ اختتامیه.",
+          "description": "۲۷ فوریه ۲۰۲۷ (۸ اسفند ۱۴۰۵) در شانتیی، پاریس بزرگ، با نمایش و شنیدنِ آثار، اهدای جوایز و اجرای زنده‌ی موسیقی در شبِ اختتامیه.",
           "cta": {
             "label": "جشنواره ←",
             "href": "/festival"
@@ -1184,7 +1184,8 @@ export const content: Record<Locale, Content> = {
           "points": [
             "میزبان: جشنواره‌ی بین‌المللی فیلم کوتاه یوآلیتی، شانتیی، پاریس بزرگ",
             "جوایز: تندیسِ جشنواره و دیپلمِ افتخار",
-            "ارسالِ اثر از ایران: از طریقِ صفحه‌ی تماس، بدونِ پرداختِ هزینه"
+            "ارسالِ اثر از ایران: از طریقِ صفحه‌ی تماس، بدونِ پرداختِ هزینه",
+            "ارسال به این بخش ۲۷ دسامبر ۲۰۲۶ بسته شد. اعلامِ برگزیده‌ها: ۱۵ ژانویهٔ ۲۰۲۷."
           ],
           "cta": {
             "label": "ارسالِ موزیک‌ویدیو ←",
@@ -1238,24 +1239,28 @@ export const content: Record<Locale, Content> = {
           "date": "2026-10-19",
           "endDate": "",
           "label": "آغازِ ارسالِ اثر",
+          "badge": "",
           "highlight": false
         },
         {
-          "date": "2026-12-27",
+          "date": "2027-02-14",
           "endDate": "",
           "label": "پایانِ مهلتِ ارسالِ ترانه‌ها",
+          "badge": "تمدید شد",
           "highlight": false
         },
         {
-          "date": "2027-01-15",
+          "date": "2027-02-27",
           "endDate": "",
-          "label": "اعلامِ آثارِ برگزیده",
+          "label": "اعلامِ نُه ترانه‌ی برگزیده در شبِ اختتامیه",
+          "badge": "",
           "highlight": false
         },
         {
-          "date": "2027-02-26",
-          "endDate": "2027-02-27",
+          "date": "2027-02-27",
+          "endDate": "",
           "label": "برگزاریِ جشنواره، شانتیی، پاریس بزرگ",
+          "badge": "",
           "highlight": true
         }
       ],
@@ -1264,14 +1269,9 @@ export const content: Record<Locale, Content> = {
       "programmeTitle": "برنامه",
       "programme": [
         {
-          "date": "2027-02-26",
-          "title": "نمایش و شنیدن",
-          "description": "نمایشِ موزیک‌ویدیوهای برگزیده‌ی بخشِ عمومی و شنیدنِ ترانه‌های برگزیده‌ی دو بخشِ ترانه."
-        },
-        {
           "date": "2027-02-27",
-          "title": "شبِ اختتامیه — جوایز و اجرای زنده",
-          "description": "اهدای تندیس و دیپلمِ افتخار، اعلامِ نُه ترانه‌ی برنده‌ی آلبومِ «آکوردهای آزادی»، و اجرای زنده‌ی موسیقی."
+          "title": "نمایش، شنیدن و شبِ اختتامیه",
+          "description": "نمایشِ موزیک‌ویدیوهای برگزیده‌ی بخشِ عمومی و شنیدنِ ترانه‌های برگزیده‌ی دو بخشِ ترانه؛ سپس شبِ اختتامیه با اهدای تندیس و دیپلمِ افتخار، اعلامِ نُه ترانه‌ی برنده‌ی آلبومِ «آکوردهای آزادی»، و اجرای زنده‌ی موسیقی."
         }
       ],
       "juryTitle": "هیئت داوران",

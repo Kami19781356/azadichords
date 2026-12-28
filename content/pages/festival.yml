@@ -30,10 +30,12 @@ sections:
       - "Host: YOUALITY International Short Film Festival, Chantilly · Greater Paris"
       - "Awards: the festival statuette and honorary diplomas"
       - "Submit through the festival's FilmFreeway page"
+      - "Submissions closed on December 27, 2026. Selection announced on January 15, 2027."
     points_fa:
       - "میزبان: جشنواره‌ی بین‌المللی فیلم کوتاه یوآلیتی، شانتیی، پاریس بزرگ"
       - "جوایز: تندیسِ جشنواره و دیپلمِ افتخار"
       - "ارسالِ اثر از ایران: از طریقِ صفحه‌ی تماس، بدونِ پرداختِ هزینه"
+      - "ارسال به این بخش ۲۷ دسامبر ۲۰۲۶ بسته شد. اعلامِ برگزیده‌ها: ۱۵ ژانویهٔ ۲۰۲۷."
     ctaLabel_en: Submit a music video →
     ctaLabel_fa: ارسالِ موزیک‌ویدیو ←
     ctaHref: https://filmfreeway.com/youality
@@ -85,14 +87,15 @@ dates:
   - date: "2026-10-19"
     label_en: Submissions open
     label_fa: آغازِ ارسالِ اثر
-  - date: "2026-12-27"
+  - date: "2027-02-14"
     label_en: Song-sections deadline
     label_fa: پایانِ مهلتِ ارسالِ ترانه‌ها
-  - date: "2027-01-15"
-    label_en: Selections announced
-    label_fa: اعلامِ آثارِ برگزیده
-  - date: "2027-02-26"
-    endDate: "2027-02-27"
+    badge_en: Extended
+    badge_fa: تمدید شد
+  - date: "2027-02-27"
+    label_en: The nine winning songs announced at the closing night
+    label_fa: اعلامِ نُه ترانه‌ی برگزیده در شبِ اختتامیه
+  - date: "2027-02-27"
     label_en: The festival, Chantilly · Greater Paris
     label_fa: برگزاریِ جشنواره، شانتیی، پاریس بزرگ
     highlight: true
@@ -101,16 +104,11 @@ datesNote_fa: مهلت‌های بخشِ عمومی طبقِ صفحه‌ی جش�
 programmeTitle_en: Programme
 programmeTitle_fa: برنامه
 programme:
-  - date: "2027-02-26"
-    title_en: Screenings & Listening
-    title_fa: نمایش و شنیدن
-    description_en: The selected music videos of the general section, and the selected songs of the two song sections.
-    description_fa: نمایشِ موزیک‌ویدیوهای برگزیده‌ی بخشِ عمومی و شنیدنِ ترانه‌های برگزیده‌ی دو بخشِ ترانه.
   - date: "2027-02-27"
-    title_en: Closing Night — Awards & Live Performance
-    title_fa: شبِ اختتامیه — جوایز و اجرای زنده
-    description_en: The festival statuettes and honorary diplomas, the nine winning songs of the «Freedom Chords» album — and a live music performance.
-    description_fa: اهدای تندیس و دیپلمِ افتخار، اعلامِ نُه ترانه‌ی برنده‌ی آلبومِ «آکوردهای آزادی»، و اجرای زنده‌ی موسیقی.
+    title_en: Screenings, Listening & Closing Night
+    title_fa: نمایش، شنیدن و شبِ اختتامیه
+    description_en: The selected music videos of the general section and the selected songs of the two song sections; then the closing night — the festival statuettes and honorary diplomas, the nine winning songs of the «Freedom Chords» album, and a live music performance.
+    description_fa: نمایشِ موزیک‌ویدیوهای برگزیده‌ی بخشِ عمومی و شنیدنِ ترانه‌های برگزیده‌ی دو بخشِ ترانه؛ سپس شبِ اختتامیه با اهدای تندیس و دیپلمِ افتخار، اعلامِ نُه ترانه‌ی برنده‌ی آلبومِ «آکوردهای آزادی»، و اجرای زنده‌ی موسیقی.
 juryTitle_en: Jury
 juryTitle_fa: هیئت داوران
 juryText_en: Musicians, poets and filmmakers. Members will be announced here.
